@@ -1,0 +1,12 @@
+{
+	"name": "ds_sql_patients",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_sqldb_hospital",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": []
+	}
+}
